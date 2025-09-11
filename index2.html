@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanuja's Portfolio</title>
+    <meta name="description" content="Tanuja Devi Dadisetty — 3rd-year B.Tech (AI & ML) student focused on full-stack development, problem solving, and building web/mobile apps.">
+    <meta name="author" content="Tanuja Devi Dadisetty">
+    <meta name="keywords" content="Tanuja Devi Dadisetty, portfolio, full-stack developer, AI ML, B.Tech, web development, React, JavaScript">
+    
+    <meta property="og:title" content="Tanuja Devi Dadisetty — Portfolio">
+    <meta property="og:description" content="3rd-year B.Tech (AI & ML) student focused on full-stack development, problem solving, and building web/mobile apps.">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="styles2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div style="color:#5d92f5" class="logo-icon">Tanuja's Portfolio</div>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#internships" class="nav-link">Internships</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h3 style="color: #A5B4FC;"> Hello, This is</h3>
+                    <h1 class="hero-name">Tanuja Devi Dadisetty</h1>
+                    <h2 class="hero-title" style="color: #5d92f5;">Full Stack Developer | Creative Problem Solver | Tech Enthusiast</h2>
+                    <!-- <p class="hero-description" style="color: #E0E7FF;">I design and develop modern, user-friendly web & mobile applications that bring ideas to life. Passionate about clean code, seamless experiences, and building impactful digital solutions.</p> -->
+                    
+                    <div class="hero-social">
+                        <a href="https://github.com/TANUJADEV1DADISETTY" class="social-link github" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:dtanuja3011@gmail.com" class="social-link email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/tanuja-devi-d-213215291/" class="social-link linkedin" target="_blank" rel="noopener">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="scrollToSection('projects')">View My Work</button>
+                        <button class="btn-secondary" onclick="downloadResume()">
+                            <i class="fas fa-download"></i>
+                            Download CV
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="https://i.postimg.cc/L6dkMX0z/thub-profile-removebg-preview.png" alt="Tanuja Devi Dadisetty" class="profile-img">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-bio"> I am Tanuja Devi Dadisetty, a 3rd-year engineering student with a strong interest in <span class="highlight">full-stack development</span> and <span class="highlight">problem-solving</span>. I enjoy building innovative web and mobile applications that combine creativity with functionality. My career focus is on becoming a skilled software developer, and I am passionate about continuous learning, teamwork, and using technology to solve real-world challenges.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://i.postimg.cc/zXSKtPqm/Gemini-Generated-Image-kf3oe1kf3oe1kf3o.png" alt="A professional headshot of Tanuja Devi Dadisetty">
+                </div>
+                </div>
+                
+                <div class="about-education">
+                    <h3 style="color: #A5B4FC;">Academics</h3><br>
+                    <div class="education-card">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>B.Tech — Artificial Intelligence & Machine Learning</h3>
+                            <p class="education-college">Aditya College of Engineering and Technology</p>
+                            <p class="education-year">Expected Graduation: 2027</p>
+                            <div class="cgpa-badge">CGPA: 9.33</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills-->
+
+    <section id="skills" class="skills">
+    <div class="container">
+        <header class="section-header">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="section-divider"></div>
+        </header>
+
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3 class="category-title">Programming Languages</h3>
+                <div class="skill-items-container">
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-icon">
+                        <span class="skill-name">Python</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="skill-icon">
+                        <span class="skill-name">Java</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="skill-icon">
+                        <span class="skill-name">C++</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" class="skill-icon">
+                        <span class="skill-name">C</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3 class="category-title">Web Technologies</h3>
+                <div class="skill-items-container">
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="skill-icon">
+                        <span class="skill-name">React</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-icon">
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon">
+                        <span class="skill-name">HTML5</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-icon">
+                        <span class="skill-name">CSS3</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3 class="category-title">Database & Tools</h3>
+                <div class="skill-items-container">
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" class="skill-icon">
+                        <span class="skill-name">SQL</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-icon">
+                        <span class="skill-name">Git</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="skill-icon">
+                        <span class="skill-name">GitHub</span>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-icon">
+                        <span class="skill-name">VS Code</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-core-container">
+                <h3 class="category-title">Core Skills</h3>
+                <div class="skill-items-container">
+                    <div class="skill-card">
+                        <i class="fas fa-puzzle-piece skill-icon"></i>
+                        <span class="skill-name">OOP</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-sitemap skill-icon"></i>
+                        <span class="skill-name">DSA</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-lightbulb skill-icon"></i>
+                        <span class="skill-name">Problem Solving</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-users skill-icon"></i>
+                        <span class="skill-name">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Here are some of my recent projects that showcase my skills in full-stack development and problem-solving.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="project-title">House Rent — Find Your Perfect Rental Home</h3>
+                    <p class="project-description">Search and filter rental houses by budget, location, and preferences (bedrooms, etc.).</p>
+                    <div class="project-tech">
+                        <span class="tech-badge html">HTML</span>
+                        <span class="tech-badge css">CSS</span>
+                        <span class="tech-badge js">JavaScript</span>
+                        <!-- <span class="tech-badge react">React</span> -->
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/TANUJADEV1DADISETTY/HouseHunt-Find-Your-Perfect-Rental-Home" class="btn-outline" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                        <a href="https://res.cloudinary.com/dm7wamfnf/video/upload/v1751184610/video_demo_1_1_abxftn.mp4" target = "_blank" class="btn-gradient">
+                            <i class="fas fa-external-link-alt"></i>
+                            Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="project-title">Career Path Explorer</h3>
+                    <p class="project-description">Student-focused site to explore career paths, view job opportunities, and follow roadmaps to success.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge html">HTML</span>
+                        <span class="tech-badge css">CSS</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/divya1829/Career_Path_Explorer" class="btn-outline" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=dm7wamfnf&public_id=Career_Path_explorer_1_zgwlft&profile=cld-default" target = "_blank" class="btn-gradient">
+                            <i class="fas fa-external-link-alt"></i>
+                            Demo
+                        </a>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="project-title">Tech Pulse — All-in-One Student Hub</h3>
+                    <p class="project-description">A comprehensive platform offering tech news, coding tutorials, and interview prep resources for students.</p>
+                    <div class="project-tech">
+                        <span class="tech-badge html">HTML</span>
+                        <span class="tech-badge css">CSS</span>
+                        <span class="tech-badge js">JavaScript</span>
+                    </div>
+                     <div class="project-buttons">
+                        <a href="https://github.com/divya1829/Techpulse_Final" class="btn-outline" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            Code
+                        </a>
+                     <a href="https://player.cloudinary.com/embed/?cloud_name=dm7wamfnf&public_id=Screen_Recording_2025-09-10_222124_1_zg5kgo&profile=cld-default" class="btn-outline" target="_blank" rel="noopener">
+                         <i class="fas fa-external-link-alt"></i>
+                         Demo
+                     </a>
+                 </div>
+                </div>
+            </div>
+            
+            <div class="projects-footer">
+                <p>Want to see more of my work?</p>
+                <a href="https://github.com/TANUJADEV1DADISETTY" class="btn-outline-large" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i>
+                    View All Projects on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Internship Section -->
+    <section id="internships" class="internships">
+    <div class="container">
+        <header class="section-header">
+            <h2 class="section-title">Internships</h2>
+            <div class="section-divider"></div>
+        </header>
+
+        <div class="internship-grid">
+            <div class="internship-card">
+                <div class="internship-header">
+                    <h3 class="internship-title" style="color: #E5E7EB;">Full Stack Development Intern</h3>
+                    <p class="internship-company" style="color: #9CA3AF;">Technical Hub</p>
+                    <p class="internship-duration"><span>May 2025</span> - <span>June 2025</span></p>
+                </div>
+                <div class="internship-project-details">
+                    <!-- <img src="path/to/your/career-path-explorer.png" alt="Career Path Explorer Project" class="project-preview-image"> -->
+                   <h4>Career Path Explorer Project</h4><br>
+                    <p class="project-description">
+                        As an FSD intern, I built the **Career Path Explorer** project. This web application helps students explore career paths, view job opportunities, and follow roadmaps to success.
+                    </p>
+                </div>
+                <div class="internship-footer">
+                    <a href="https://drive.google.com/file/d/1I8OgWvLDznwAkbOjJuLeprcWH35KXfdK/view?usp=sharing" target="_blank" class="certificate-button">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+
+            <div class="internship-card">
+                <div class="internship-header">
+                    <h3 class="internship-title" style="color: #E5E7EB;">Web Development Intern</h3>
+                    <p class="internship-company" style="color: #9CA3AF;">APSCHE (Govt.)</p>
+                    <p class="internship-duration"><span>May 2025</span> - <span>June 2025</span></p>
+                </div>
+                <div class="internship-project-details">
+                    <h4>House-Rent Project</h4><br>
+                    <!-- <img src="path/to/your/house-rent-project.png" alt="House Rent Project" class="project-preview-image"> -->
+                    <p class="project-description">
+                        During my web development internship, I developed the **House Rent** project. This application allows users to search and filter rental houses by budget, location, and other preferences.
+                    </p>
+                </div>
+                <div class="internship-footer">
+                    <a href="https://drive.google.com/file/d/1Eqe4sdkjbhhaJfCYCZegpG16ftXZjcTF/view?usp=sharing" target="_blank" class="certificate-button">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    
+<!-- Certfication Section -->
+
+    <section id="certifications" class="certifications">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Professional certifications and achievements that validate my technical expertise and commitment to continuous learning.</p>
+        </div>
+        
+        <div class="certifications-grid">
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon cisco">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>C — Cisco Networking Academy</h3>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/1zcTs8LM/Screenshot-2025-09-05-200812.png" alt="Cisco Networking Academy Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/1Vh7iFcF3bdrnLprRVMWRkItcIBPsMj--/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+            
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon oracle">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Java Certified Foundations Associate</h3>
+                        <p class="cert-issuer">Oracle Academy</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/CLqcwZ8D/Screenshot-2025-09-05-203209.png" alt="Java Certified Foundations Associate Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/182XttzanIn1S51zC1ZhEfe1EdPGA7yyN/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+
+            <div class="certification-card">
+    <div class="cert-header">
+        <div class="cert-icon certiport">
+            <i class="fas fa-code"></i>
+        </div>
+        <div class="cert-info">
+            <h3>C++ — Cisco Networking Academy</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+        </div>
+    </div>
+    <div class="cert-image-container">
+        <img src="https://i.postimg.cc/3JY6kVRW/Screenshot-2025-09-10-223105.png" alt= "Cisco Networking Academy Certificate" class="cert-image">
+    </div>
+    <div class="cert-footer">
+        <a href="https://drive.google.com/file/d/1bPt9q1l6LM-OXKnP10-VYZnAAHEHGCuO/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+            <i class="fas fa-award"></i> View Certificate
+        </a>
+    </div>
+</div>
+
+<div class="certification-card">
+    <div class="cert-header">
+        <div class="cert-icon hackerrank">
+            <i class="fab fa-js"></i>
+        </div>
+        <div class="cert-info">
+            <h3>JavaScript Certificate</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+        </div>
+    </div>
+    <div class="cert-image-container">
+        <img src="https://i.postimg.cc/VNnBBsZw/Screenshot-2025-09-10-223536.png" alt="JavaScript (Basic) Certificate" class="cert-image">
+    </div>
+    <div class="cert-footer">
+        <a href="https://drive.google.com/file/d/1czgoCTUPgRBAYOTbLjjp4ATT7zc-C1ue/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+            <i class="fas fa-award"></i> View Certificate
+        </a>
+    </div>
+</div>
+            
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon certiport">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>IT Specialist — HTML & CSS</h3>
+                        <p class="cert-issuer">Certiport</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/W4Xn50RR/It-specialist-html-css-certificate.jpg" alt="IT Specialist — HTML & CSS Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/1lkhl1EEDyd8JJpCleBb330LOZEmP0KfE/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+            
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon hackerrank">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>SQL (Intermediate)</h3>
+                        <p class="cert-issuer">HackerRank</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/qqdxRwy3/Screenshot-2025-09-05-220724.png" alt="SQL (Intermediate) Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/1Ja9gW2HMTOp0YyxGdoc-vz-m3m81J_R2/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon hackerrank">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Python Essentials</h3>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/NFCJHcVW/Screenshot-2025-09-10-224656.png" alt="SQL (Intermediate) Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/1pggQU3FtrQ0PKrkRuNLzMVeZfFzygi-_/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+            
+            <div class="certification-card">
+                <div class="cert-header">
+                    <div class="cert-icon aws">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>AWS Academy Graduate — Cloud Foundations</h3>
+                        <p class="cert-issuer">AWS Academy</p>
+                    </div>
+                </div>
+                <div class="cert-image-container">
+                    <img src="https://i.postimg.cc/Kcrnfnt0/Screenshot-2025-09-05-220836.png" alt="AWS Academy Graduate Certificate" class="cert-image">
+                </div>
+                <div class="cert-footer">
+                    <a href="https://drive.google.com/file/d/1YcgB5FffG-5OqVEHIVwSi7SeAXnr-x16/view?usp=sharing" class="certificate-button" target="_blank" rel="noopener">
+                        <i class="fas fa-award"></i> View Certificate
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        
+        
+
+
+
+        
+        <div class="achievements-stats">
+            <div class="achievement-stat">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Professional Certifications</div>
+            </div>
+            <div class="achievement-stat">
+                <div class="stat-number">9.33</div>
+                <div class="stat-label">CGPA Achievement</div>
+            </div>
+            <div class="achievement-stat">
+                <div class="stat-number">2+</div>
+                <div class="stat-label">Years Learning</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">I'm always interested in new opportunities and collaborations. Feel free to reach out if you'd like to work together!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form-section">
+                    <h3>Send a Message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your message..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-gradient">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-section">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon email">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:dtanuja3011@gmail.com" class="contact-value">dtanuja3011@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon phone">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+919391773863" class="contact-value">+91 9300000003</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Find me on</h3>
+                        <div class="social-grid">
+                            <a href="https://www.linkedin.com/in/tanuja-devi-d-213215291/" class="social-item linkedin" target="_blank" rel="noopener">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/TANUJADEV1DADISETTY" class="social-item github" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://leetcode.com/u/dtanuja3011/" class="social-item leetcode" target="_blank" rel="noopener">
+                                <i class="fas fa-code"></i>
+                                <span>LeetCode</span>
+                            </a>
+                            <a href="https://www.geeksforgeeks.org/user/dtanujairr/" class="social-item gfg" target="_blank" rel="noopener">
+                                <i class="fas fa-trophy"></i>
+                                <span>GeeksforGeeks</span>
+                            </a>
+                            <a href="https://www.codechef.com/users/tanujadevi" class="social-item codechef" target="_blank" rel="noopener">
+                                <i class="fas fa-utensils"></i>
+                                <span>CodeChef</span>
+                            </a>
+                            <a href="https://www.hackerrank.com/profile/dtanuja3011" class="social-item hackerrank" target="_blank" rel="noopener">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>HackerRank</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <!-- <div class="logo-icon">TD</div> -->
+                        <span style="color: #5d92f5;">Tanuja Devi Dadisetty</span>
+                    </div>
+                    <p style = "color:#9CA3AF" class="footer-tagline">Building the future, one line of code at a time.</p>
+                </div>
+                
+                <!-- <div class="footer-links"> -->
+                    <!-- <h4>Quick Links</h4> -->
+                    <!-- <div class="footer-nav"> -->
+                        <!-- <a href="#home" onclick="scrollToSection('home')">Home</a> -->
+                        <!-- <a href="#about" onclick="scrollToSection('about')">About</a> -->
+                        <!-- <a href="#skills" onclick="scrollToSection('skills')">Skills</a> -->
+                        <!-- <a href="#projects" onclick="scrollToSection('projects')">Projects</a> -->
+                        <!-- <a href="#contact" onclick="scrollToSection('contact')">Contact</a> -->
+                    <!-- </div> -->
+                <!-- </div> -->
+                
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="footer-social-links">
+                        <a href="https://github.com/TANUJADEV1DADISETTY" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/tanuja-devi-d-213215291/" target="_blank" rel="noopener">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:dtanuja3011@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- <div class="footer-bottom"> -->
+                <!-- <div class="footer-copyright"> -->
+                    <!-- <p>&copy; 2024 Tanuja Devi Dadisetty. Crafted with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p> -->
+                <!-- </div> -->
+                <!-- <div class="footer-tech"> -->
+                    <!-- <span>Made with passion & dedication</span> -->
+                <!-- </div> -->
+            <!-- </div> -->
+        </div>
+        <div style="text-align: center;">&copy; 2025 Tanuja Devi | All rights reserved.</div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <!-- <div id="toast" class="toast"> -->
+        <!-- <div class="toast-content"> -->
+            <!-- <i class="toast-icon fas fa-check-circle"></i> -->
+            <!-- <span class="toast-message">Thanks — I'll get back to you within 3–5 business days.</span> -->
+        <!-- </div> -->
+    <!-- </div> -->
+
+    <script src="script22.js"></script>
+</body>
+</html>
